@@ -1,0 +1,10 @@
+{
+  "id": "view-cards",
+  "name": "カード",
+  "version": "1.0.0",
+  "category": "view",
+  "description": "大きな画像のカードを並べます。マウスを乗せると、プレイのボタンが出ます。",
+  "author": "upnt",
+  "apiVersion": 2,
+  "assembly": "GameCont.Plugin.CardsView.dll"
+}
